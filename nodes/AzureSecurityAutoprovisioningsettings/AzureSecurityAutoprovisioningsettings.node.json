@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAzureSecurityAutoprovisioningsettings",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-security-autoprovisioningsettings"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-security-autoprovisioningsettings?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
